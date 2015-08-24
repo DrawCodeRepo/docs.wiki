@@ -23,6 +23,8 @@
 - ruby
 - python
 - swift
+- java
+- Go
 
 #### 관심있는 기술, 프레임워크
 - API Blueprint : API 문서 작성 문법?
