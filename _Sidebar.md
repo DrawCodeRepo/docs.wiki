@@ -7,4 +7,3 @@
 
 [[Novelty]]
 - [[새로움 정보]]
-- HTTP 프로토콜: http://www.joinc.co.kr/modules/moniwiki/wiki.php/Site/Network_Programing/AdvancedComm/HTTP
